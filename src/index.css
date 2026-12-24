@@ -108,6 +108,9 @@
    * 예전에는 좌측에 빈 여백 트랙을 둬 시트만 정중앙에 놓았는데,
    * 그러면 눈에 보이는 블록이 오른쪽으로 밀려 보였다.
    * Tailwind 임의값으로 쓰기엔 min()과 쉼표가 얽혀 있어 여기에 둔다.
+   *
+   * 1001~1199px에서는 왼쪽 메뉴(240px)가 자리를 차지해 2열이 다 들어가지 않는다.
+   * 그대로 두면 사이드바는 화면 밖으로, 본문은 메뉴 밑으로 밀리므로 이 구간은 1열로 쌓는다.
    */
   .detail-grid {
     display: block;
@@ -192,7 +195,7 @@
     font: 14px/1.6 ui-monospace, Menlo, monospace;
   }
 
-  @media (min-width: 901px) {
+  @media (min-width: 901px) and (max-width: 1000px), (min-width: 1200px) {
     .detail-grid {
       display: grid;
       grid-template-columns: minmax(min(100%, 560px), 920px) 240px;

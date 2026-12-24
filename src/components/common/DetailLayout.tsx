@@ -21,10 +21,10 @@ export function DetailLayout({
         {children}
       </div>
       {/*
-        원래 자리(dt:mt-10 → 본문 시작 56px + 40px = 96px)를 붙는 위치(dt:top-24 = 96px)와 같게 둔다.
+        원래 자리(detail:mt-10 → 본문 시작 56px + 40px = 96px)를 붙는 위치(detail:top-24 = 96px)와 같게 둔다.
         둘이 다르면 긴 글은 처음부터 96px로 밀려 내려가고, 짧은 글은 밀릴 공간이 없어 40px 위에 남는다.
       */}
-      <aside className="mt-2 flex flex-col gap-6 text-[15px] dt:col-start-2 dt:mt-10 dt:w-60 dt:sticky dt:top-24 dt:self-start dt:pt-11 print:hidden">
+      <aside className="mt-2 flex flex-col gap-6 text-[15px] detail:col-start-2 detail:mt-10 detail:w-60 detail:sticky detail:top-24 detail:self-start detail:pt-11 print:hidden">
         {sidebar}
       </aside>
     </article>
