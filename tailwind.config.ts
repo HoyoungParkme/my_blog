@@ -15,6 +15,9 @@ export default {
       screens: {
         // 디자인 핸드오프의 1000px 분기. 1000px 이하가 모바일이므로 데스크톱은 1001px부터.
         dt: "1001px",
+        // 상세 화면에서 메뉴(240) + 여백(96) + 본문(최소 560) + 간격(32) + 사이드바(240)가 나란히 들어가는 폭.
+        // src/index.css의 .detail-grid 분기와 같은 값을 쓴다.
+        detail: "1200px",
       },
       colors: {
         paper: "var(--paper)",
