@@ -138,7 +138,7 @@ export const projects: Project[] = [
     year: "2026",
     org: "디포커스 AI 팀",
     kind: "contest",
-    period: "2026.05 – 현재",
+    period: "2026.05 – 2026.11",
     roleShort: "설계 · 개발 전반",
     tags: ["Upstage Document Parse", "Solar", "GraphRAG", "Neo4j", "FastAPI"],
     summary: "2026 AI 챔피언 대회 국내 AI 트랙 최종 16위. 약관 원문을 근거로 보험 청구 가능성을 안내하는 RAG 에이전트",
