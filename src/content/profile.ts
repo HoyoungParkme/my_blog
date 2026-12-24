@@ -72,11 +72,11 @@ export interface Achievement {
 export const keyAchievements: Achievement[] = [
   {
     title: "대시보드 증감 사유 분석 AI 에이전트, PoC에서 본 프로젝트까지",
-    period: "2026.01 – 03, 2026.06 – 09 (본 프로젝트 2026.12 예정)",
+    period: "2026.01 – 03, 2026.06 – 09, 2026.12 – 현재 (본 프로젝트)",
     points: [
       "화면을 보는 사람과 데이터만 보는 AI의 간극을 문제로 정의",
       "고객사 LLM·배치 주기·기존 DB에 맞춘 AI 환경 구축",
-      "PoC와 사내 연구를 설계·개발, 고객사 임원 검토 통과 후 본 프로젝트 착수 확정",
+      "PoC와 사내 연구를 설계·개발, 고객사 임원 검토 통과 후 본 프로젝트 착수",
     ],
     href: "/projects/tableau-ai-agent",
   },
@@ -91,7 +91,7 @@ export const keyAchievements: Achievement[] = [
   },
   {
     title: "정유사 SAP 기준정보 6종 검증 자동화 플랫폼 개발",
-    period: "2026.10 – 현재",
+    period: "2026.10 – 2026.12",
     points: [
       "엑셀로 하던 기준정보 6종 검증을 사내 규칙의 시스템 검사와 AI 검토로 전환",
       "규칙 변경·변환 규칙 구현·조회 Agent와 MCP 서버 개발",
@@ -125,6 +125,7 @@ export const academicHistory: HistoryEntry[] = [
 
 /** 자격증. 다른 이력 블록과 같이 최신순으로 둔다. 약칭이 널리 쓰이는 건 괄호로 함께 적는다. */
 export const certifications: HistoryEntry[] = [
+  { term: "2026.12", name: "정보처리기사", detail: "한국산업인력공단" },
   {
     term: "2025.12",
     name: "Salesforce Certified Data Cloud Consultant",

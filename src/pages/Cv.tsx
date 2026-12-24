@@ -104,7 +104,14 @@ export default function Cv({ full = false }: { full?: boolean }) {
               key={project.slug}
               className="grid grid-cols-[112px_minmax(0,1fr)_auto] gap-x-3 border-b border-rule py-1 last:border-b-0"
             >
-              <span className="whitespace-nowrap tabular-nums text-ink-faint">{project.period}</span>
+              {/* 기간이 여럿이면 112px 칸을 넘어 제목과 겹치므로 기간마다 줄을 나눈다 (ProjectList와 같은 방식) */}
+              <span className="tabular-nums text-ink-faint">
+                {project.period.split(", ").map((part) => (
+                  <span key={part} className="block whitespace-nowrap">
+                    {part}
+                  </span>
+                ))}
+              </span>
               <SiteLink href={`/projects/${project.slug}`}>
                 <span className="font-semibold">{project.title}</span>
               </SiteLink>
