@@ -95,7 +95,7 @@ export const keyAchievements: Achievement[] = [
     points: [
       "엑셀로 하던 기준정보 6종 검증을 사내 규칙의 시스템 검사와 AI 검토로 전환",
       "규칙 변경·변환 규칙 구현·조회 Agent와 MCP 서버 개발",
-      "고객사 사내망에 배포, 담당자들이 정비 작업에 사용 중",
+      "고객사 사내망에 배포, 담당자들이 정비 작업에 사용",
     ],
     href: "/projects/refinery-master-data-cleansing",
   },
