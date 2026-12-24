@@ -91,7 +91,7 @@ export const keyAchievements: Achievement[] = [
   },
   {
     title: "정유사 SAP 기준정보 6종 검증 자동화 플랫폼 개발",
-    period: "2026.10 – 현재",
+    period: "2026.10 – 2026.12",
     points: [
       "엑셀로 하던 기준정보 6종 검증을 사내 규칙의 시스템 검사와 AI 검토로 전환",
       "규칙 변경·변환 규칙 구현·조회 Agent와 MCP 서버 개발",
